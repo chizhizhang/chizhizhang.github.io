@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-03",
   "projects": [
     {
       "id": "early-stage-lifetime",
@@ -178,6 +178,34 @@
       "updated": "2026-11-23",
       "authors": "C. C. Zhang, X. Feng, and J. Jiang",
       "venue": "Reliability Engineering & System Safety",
+      "referenceDetails": "manuscript in revision"
+    },
+    {
+      "id": "calibrated-prefix-stopping",
+      "title": "Calibrated prefix stopping for battery lifetime monitoring",
+      "short": "Calibrated prefix stopping",
+      "journal": "JDMD",
+      "status": "In revision",
+      "area": "Reliability",
+      "file": "calibrated-prefix-stopping-code.zip",
+      "description": "Cellwise drift calibration, sequential forecast release, and retrospective battery lifetime evaluation.",
+      "includes": [
+        "Numerical analysis and separate figure generation",
+        "Pinned Python dependencies and editable framework assets",
+        "Data citations, input layout and frozen extraction settings"
+      ],
+      "data": "The README links the public MATR, NMC532, and Tongji datasets. The exact replay uses the prepared inputs supplied in the journal review package.",
+      "commands": [
+        "python -m pip install -r scripts/requirements.txt",
+        "python -X utf8 -B scripts/main.py reproduce --output-dir outputs/reproduced",
+        "python -X utf8 -B scripts/figure.py --input-dir outputs/reproduced/revision_20261109_evidence --figure-dir outputs/rendered_figures"
+      ],
+      "language": "Python",
+      "bytes": 1261938,
+      "sha256": "d891cf7a3dc4dd6ea9b791330ba25a9b1433c49da05c5146bcfc870385f67aee",
+      "updated": "2026-12-03",
+      "authors": "C. C. Zhang, X. Feng, and J. Jiang",
+      "venue": "Journal of Dynamics, Monitoring and Diagnostics",
       "referenceDetails": "manuscript in revision"
     }
   ],
