@@ -2,6 +2,33 @@
   "updated": "2026-12-03",
   "projects": [
     {
+      "id": "conformal-adaptive-inspection",
+      "title": "Conformal risk control for adaptive inspection of degrading devices with retrospective evidence from lithium-ion cells and semiconductor lasers",
+      "short": "Adaptive inspection replay",
+      "journal": "RESS",
+      "status": "In revision",
+      "area": "Reliability",
+      "file": "adaptive-inspection-replay-code.zip",
+      "description": "Retrospective inspection replay, conformal rank calibration, and numerical analysis for battery and semiconductor-laser degradation.",
+      "includes": [
+        "Replay and numerical analysis code",
+        "MIT–Stanford cohort preparation",
+        "Numerical dependencies and input instructions"
+      ],
+      "data": "Code only. Running the analyses requires the matching input records described in the README.",
+      "commands": [
+        "python -m pip install -r scripts/requirements.txt",
+        "python -B scripts/main.py --without-controlled-data"
+      ],
+      "language": "Python",
+      "bytes": 15534,
+      "sha256": "375efd6350e8a73dffdec4933b1c726b29a75ec089669ab4af724fc3f2cd79ec",
+      "updated": "2026-12-03",
+      "authors": "X. Feng, J. Jiang, and C. C. Zhang",
+      "venue": "Reliability Engineering & System Safety",
+      "referenceDetails": "manuscript in revision"
+    },
+    {
       "id": "early-stage-lifetime",
       "title": "Prefix Treatment and Bayesian Partial Pooling for Early-Stage Lifetime Prediction from Degradation Data",
       "short": "Early-stage lifetime prediction",
