@@ -2071,28 +2071,12 @@ body.dark {
 }
 
 .overview-keyline {
-  display: grid;
-  gap: .9rem;
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(104, 152, 202, .14);
-}
-
-.overview-topic-block,
-.overview-recruit-block {
-  padding: .95rem 1rem;
-  border-radius: 20px;
+  margin-top: 1.15rem;
+  padding: .85rem 1rem;
   border: 1px solid rgba(86, 147, 214, .1);
-}
-
-.overview-topic-block {
+  border-radius: 20px;
   background:
     linear-gradient(160deg, rgba(255, 255, 255, .94), rgba(242, 248, 255, .92) 56%, rgba(248, 251, 255, .96));
-}
-
-.overview-recruit-block {
-  background:
-    linear-gradient(160deg, rgba(233, 246, 242, .94), rgba(255, 255, 255, .92) 58%, rgba(238, 246, 255, .9));
 }
 
 .overview-aside-label {
@@ -2108,15 +2092,15 @@ body.dark {
 .overview-keywords {
   display: flex;
   flex-wrap: wrap;
-  gap: .48rem .54rem;
+  gap: .4rem .5rem;
 }
 
 .overview-keyword {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 38px;
-  padding: .38rem .78rem;
+  min-height: 36px;
+  padding: .28rem .62rem;
   border-radius: 999px;
   border: 1px solid rgba(86, 147, 214, .08);
   background: rgba(255, 255, 255, .86);
@@ -2125,14 +2109,21 @@ body.dark {
   font-size: .92rem;
   font-weight: 600;
   letter-spacing: 0;
+  text-align: center;
   box-shadow: none;
 }
 
-.overview-recruit-block p {
+.overview-admissions {
+  margin-top: .72rem;
+  padding-top: .65rem;
+  border-top: 1px solid rgba(104, 152, 202, .18);
+}
+
+.overview-admissions p {
   margin: 0;
   color: #365674;
   font-size: .97rem;
-  line-height: 1.72;
+  line-height: 1.55;
 }
 
 .dark #about .portrait-title .profile-role {
@@ -2163,22 +2154,13 @@ body.dark {
 }
 
 .dark .overview-keyline {
-  border-top-color: rgba(126, 177, 232, .14);
-}
-
-.dark .overview-topic-block,
-.dark .overview-recruit-block {
   border-color: rgba(126, 177, 232, .12);
-}
-
-.dark .overview-topic-block {
   background:
     linear-gradient(160deg, rgba(17, 31, 48, .92), rgba(13, 24, 38, .98));
 }
 
-.dark .overview-recruit-block {
-  background:
-    linear-gradient(160deg, rgba(17, 38, 61, .92), rgba(12, 24, 38, .98));
+.dark .overview-admissions {
+  border-top-color: rgba(126, 177, 232, .18);
 }
 
 .dark .overview-keyword {
@@ -2188,7 +2170,7 @@ body.dark {
   box-shadow: none;
 }
 
-.dark .overview-recruit-block p {
+.dark .overview-admissions p {
   color: rgba(226, 237, 255, .82);
 }
 
@@ -2205,11 +2187,6 @@ body.dark {
 
   .overview-lede {
     font-size: 1.06rem;
-  }
-
-  .overview-keyline {
-    flex-direction: column;
-    gap: .58rem;
   }
 }
 
@@ -2344,17 +2321,6 @@ body.dark {
   margin-top: 1.05rem;
 }
 
-.overview-keyline {
-  grid-template-columns: minmax(0, 1.12fr) minmax(260px, .88fr);
-  gap: 1rem;
-  margin-top: 1.15rem;
-}
-
-.overview-topic-block,
-.overview-recruit-block {
-  height: 100%;
-}
-
 .dark #about .portrait-title {
   border-bottom-color: rgba(126, 177, 232, .14);
 }
@@ -2390,8 +2356,7 @@ body.dark {
     height: auto;
   }
 
-  .overview-stage-header,
-  .overview-keyline {
+  .overview-stage-header {
     grid-template-columns: 1fr;
   }
 
@@ -2407,6 +2372,10 @@ body.dark {
 
   .overview-stage {
     padding: 1.18rem 1rem 1rem;
+  }
+
+  #about .overview-copy p {
+    text-align: start;
   }
 }
 
@@ -2768,8 +2737,7 @@ body.dark {
 }
 
 @media (min-width: 992px) and (max-width: 1199.98px) {
-  .overview-stage-header,
-  .overview-keyline { grid-template-columns: 1fr; }
+  .overview-stage-header { grid-template-columns: 1fr; }
   .overview-quote { max-width: none; }
 }
 #contact-map .leaflet-popup-content { color: #173759; line-height: 1.65; }
