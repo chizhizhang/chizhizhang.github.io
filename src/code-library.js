@@ -34,7 +34,7 @@
   function codeGroups(projects){
     const groups = [
       ['published', 'Published', projects.filter(p => p.status === 'Published')],
-      ['in-revision', 'Unpublished · In revision or under review', projects.filter(p => p.status !== 'Published')],
+      ['in-revision', 'Unpublished', projects.filter(p => p.status !== 'Published')],
     ];
     return groups.filter(([, , items]) => items.length).map(([id, title, items]) =>
       `<section class="code-group" id="${id}" aria-labelledby="${id}-title"><h3 class="code-group-title" id="${id}-title">${title}</h3>${items.map(codeCard).join('')}</section>`

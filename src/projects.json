@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-12",
   "projects": [
+    {
+      "id": "parrondo-reversal",
+      "title": "State memory and Parrondo reliability reversal under periodic switching",
+      "short": "Parrondo reliability reversal",
+      "journal": "Research code",
+      "status": "In preparation",
+      "area": "Reliability",
+      "file": "parrondo-reversal-code.zip",
+      "description": "Periodic switching, order effects and robustness bounds in a capability model, NASA battery records and EdNet learning histories.",
+      "includes": [
+        "Fitted models and aggregate results",
+        "Analysis scripts and numerical checks",
+        "Figure and table generators, editable diagrams and reproduction instructions"
+      ],
+      "data": "The checks run on the supplied results. For full reanalysis, obtain the NASA RW9–RW12 records and EdNet KT2 data from the sources linked in the README.",
+      "commands": [
+        "python -m pip install -r requirements.txt",
+        "python check_results.py",
+        "python main_tables.py",
+        "python supplement.py --results outputs --output supplement.tex"
+      ],
+      "language": "Python",
+      "bytes": 274110,
+      "sha256": "575bdd6838ad96c5693dd5494c6cbac85cb1bd30d931b975fdfc0db6894b9d73",
+      "updated": "2026-12-12",
+      "authors": "J. Dong and C. C. Zhang",
+      "venue": "Unpublished manuscript",
+      "referenceDetails": "2026"
+    },
     {
       "id": "conformal-adaptive-inspection",
       "title": "Conformal risk control for adaptive inspection of degrading devices with retrospective evidence from lithium-ion cells and semiconductor lasers",
