@@ -3,7 +3,7 @@
   "projects": [
     {
       "id": "parrondo-reversal",
-      "title": "State memory and Parrondo reliability reversal under periodic switching",
+      "title": "Switching order and Parrondo reliability reversal in stochastic systems with memory",
       "short": "Parrondo reliability reversal",
       "journal": "Research code",
       "status": "In preparation",
@@ -22,8 +22,8 @@
         "python main_tables.py"
       ],
       "language": "Python",
-      "bytes": 264802,
-      "sha256": "2344175a5b75e17dc544120d1d57c75673badb7a8fa4e71e4cd676c37522c83f",
+      "bytes": 264813,
+      "sha256": "51dd7fbfffc059e3e970354de5965e211aaa2010ee111c22c17c99b5727f17b2",
       "updated": "2026-12-12",
       "authors": "J. Dong, X. Feng, X. Chen, J. Jiang, and C. C. Zhang",
       "venue": "Unpublished manuscript",
