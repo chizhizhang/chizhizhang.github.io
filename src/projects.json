@@ -15,16 +15,15 @@
         "Analysis scripts and numerical checks",
         "Figure and table generators, editable diagrams and reproduction instructions"
       ],
-      "data": "The checks run on the supplied results. For full reanalysis, obtain the NASA RW9–RW12 records and EdNet KT2 data from the sources linked in the README.",
+      "data": "The checks and all eleven article tables run on the supplied results. For full reanalysis, obtain the NASA RW9–RW12 records and EdNet KT2 data from the sources linked in the README.",
       "commands": [
         "python -m pip install -r requirements.txt",
         "python check_results.py",
-        "python main_tables.py",
-        "python supplement.py --results outputs --output supplement.tex"
+        "python main_tables.py"
       ],
       "language": "Python",
-      "bytes": 274110,
-      "sha256": "575bdd6838ad96c5693dd5494c6cbac85cb1bd30d931b975fdfc0db6894b9d73",
+      "bytes": 264802,
+      "sha256": "2344175a5b75e17dc544120d1d57c75673badb7a8fa4e71e4cd676c37522c83f",
       "updated": "2026-12-12",
       "authors": "J. Dong and C. C. Zhang",
       "venue": "Unpublished manuscript",
