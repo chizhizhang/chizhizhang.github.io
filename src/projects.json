@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "projects": [
+    {
+      "id": "event-history-reduction",
+      "title": "Event history reduction for sharp comparison of reliability forecasts from incomplete inspections",
+      "short": "Event history reduction",
+      "journal": "RESS",
+      "status": "In revision",
+      "area": "Reliability",
+      "file": "event-history-reduction-code.zip",
+      "description": "Paired forecast comparisons under terminal withdrawal and asynchronous inspections, with bounds on the rankings supported by incomplete records.",
+      "includes": [
+        "Count recursion, onset windows and direct assignment",
+        "Synthetic generators, minimum cut verification and timing benchmarks",
+        "Laser study analyses and reproduction instructions"
+      ],
+      "data": "Code only. Synthetic examples run offline. The optional gallium arsenide analysis retrieves public current measurements. The optical power studies require the original records from the corresponding author.",
+      "commands": [
+        "python -m pip install -r scripts/requirements.txt",
+        "python -B scripts/comparison.py --stage examples",
+        "python -B scripts/main.py --case upgrade --stage closure"
+      ],
+      "language": "Python",
+      "bytes": 70824,
+      "sha256": "2a4c54f66e9dd55063f3c686dbcf1b350d4e87d1fef3affe2332102749d63750",
+      "updated": "2026-12-16",
+      "authors": "C. C. Zhang, X. Feng, and J. Jiang",
+      "venue": "Reliability Engineering & System Safety",
+      "referenceDetails": "manuscript in revision"
+    },
     {
       "id": "parrondo-reversal",
       "title": "Switching order and Parrondo reliability reversal in stochastic systems with memory",
