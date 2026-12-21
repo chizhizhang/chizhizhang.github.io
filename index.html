@@ -1,301 +1,1133 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chizhi Chris Zhang | Reliability Engineering &amp; Data Science</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Academic Pro Chizhi Zhang">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Roboto+Mono&amp;family=Roboto:wght@400;700&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Roboto+Mono&amp;family=Roboto:wght@400;700&amp;display=swap"
+    media="all" onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:wght@400;600;700&amp;display=swap"
+    media="all" onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;display=swap"
+    media="all" onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet" href="./assets/vendor-bundle.css" media="all"
+    onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet" href="./assets/fancybox.css"
+    integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw=="
+    media="all" onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet" href="./assets/leaflet.css" integrity="" media="all"
+    onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet" href="./assets/site-base.css">
+  <link rel="stylesheet" href="./assets/site-custom.css?v=a8cfa3b5d1ae">
+  <link rel="stylesheet" href="./assets/code-light.css" title="hl-light" media="all"
+    onload="this.media=&quot;all&quot;">
+  <link rel="stylesheet" href="./assets/code-dark.css" title="hl-dark" media="print"
+    onload="this.media=&quot;all&quot;" disabled="">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <meta name="author" content="Prof. Chizhi Chris Zhang">
-  <meta name="description" content="Chizhi Chris Zhang is Professor in Data Science at CIOMP, Chinese Academy of Sciences. He studies reliability engineering, data mining in semiconductor manufacturing and computational optics.">
+  <meta name="description"
+    content="Academic homepage of Chizhi Chris Zhang, with research in algorithms, reliability engineering, and artificial intelligence.">
+  <link rel="alternate" hreflang="en-us" href="https://chizhizhang.github.io/">
   <link rel="canonical" href="https://chizhizhang.github.io/">
-  <meta property="og:type" content="profile">
-  <meta property="og:site_name" content="Chizhi Chris Zhang">
-  <meta property="og:title" content="Chizhi Chris Zhang | Reliability Engineering &amp; Data Science">
-  <meta property="og:description" content="Research on lifetime prediction, inspection planning, semiconductor manufacturing and computational optics. Publications, research code, datasets and graduate courses.">
-  <meta property="og:url" content="https://chizhizhang.github.io/">
-  <meta property="og:image" content="https://chizhizhang.github.io/logo/profile-photo.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:creator" content="@chizhizhang">
+  <link rel="manifest" href="https://chizhizhang.github.io/manifest.webmanifest">
   <link rel="icon" type="image/png" href="./logo/CCZlogo_32.png">
-  <link rel="apple-touch-icon" href="./logo/CCZlogo_180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:wght@400;500;600&amp;display=swap">
-  <link rel="stylesheet" href="./assets/leaflet.css">
-  <link rel="stylesheet" href="./assets/site-custom.css?v=20261221">
-  <script src="./assets/profile.js?v=20261221" defer></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Chizhi Chris Zhang",
-    "alternateName": ["张驰知", "張馳知", "Chizhi Zhang"],
-    "jobTitle": "Professor in Data Science",
-    "url": "https://chizhizhang.github.io/",
-    "image": "https://chizhizhang.github.io/logo/profile-photo.png",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences"
-    },
-    "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Chinese Academy of Sciences"},
-    "knowsAbout": ["Reliability engineering", "Data science", "Data mining", "Artificial intelligence", "Computational optics"],
-    "sameAs": ["https://orcid.org/0000-0003-3182-7804", "https://github.com/chizhizhang", "https://www.linkedin.com/in/chizhizhang/"]
-  }
-  </script>
+  <link rel="apple-touch-icon" type="image/png" href="./logo/CCZlogo_180.png">
+  <meta name="theme-color" content="#1565c0">
+  <meta property="twitter:card" content="summary">
+  <meta property="twitter:site" content="@chizhizhang">
+  <meta property="twitter:creator" content="@chizhizhang">
+  <meta property="twitter:image" content="https://chizhizhang.github.io/logo/CCZlogo_512.png">
+  <meta property="profile:first_name" content="Chris">
+  <meta property="profile:last_name" content="Zhang">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://chizhizhang.github.io/">
+  <meta property="og:description" content="Chizhi Chris Zhang — algorithms, reliability engineering, and artificial intelligence at CIOMP and UCAS.">
+  <meta property="og:image" content="https://chizhizhang.github.io/logo/CCZlogo_512.png">
+  <meta property="og:locale" content="en-us">
+  <meta property="og:updated_time" content="2026-10-12T00:00:00+08:00">
+  <script
+    type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://chizhizhang.github.io/"}</script>
+  <link rel="alternate" href="https://chizhizhang.github.io/index.xml" type="application/rss+xml" title="Academic">
+  <meta property="og:site_name" content="Chizhi Zhang Homepage">
+  <meta property="og:title" content="Chizhi Zhang Homepage">
+  <title>Chizhi Zhang Homepage</title>
+  <style type="text/css">
+    .medium-zoom-overlay {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity .3s;
+      will-change: opacity
+    }
+
+    .medium-zoom--opened .medium-zoom-overlay {
+      cursor: pointer;
+      cursor: zoom-out;
+      opacity: 1
+    }
+
+    .medium-zoom-image {
+      cursor: pointer;
+      cursor: zoom-in;
+      transition: transform .3s cubic-bezier(.2, 0, .2, 1) !important
+    }
+
+    .medium-zoom-image--hidden {
+      visibility: hidden
+    }
+
+    .medium-zoom-image--opened {
+      position: relative;
+      cursor: pointer;
+      cursor: zoom-out;
+      will-change: transform
+    }
+
+    .institution-logo {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      padding: 8px;
+      border-radius: 14px;
+      border: 1px solid rgba(21, 101, 192, .12);
+      background: #fff;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, .05)
+    }
+
+    .doc-logo {
+      width: 56px;
+      height: 56px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      border: 1px solid rgba(21, 101, 192, .12);
+      background: #f8fbff;
+      color: #1565c0;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, .05)
+    }
+
+    .compact-links a {
+      margin-right: .9rem
+    }
+
+    .compact-links a:last-child {
+      margin-right: 0
+    }
+
+    .section-note {
+      color: rgba(0, 0, 0, .68);
+      margin-bottom: 1rem
+    }
+
+    .keyword-cloud a {
+      display: inline-block;
+      margin: 0 .65rem .8rem 0;
+      padding: .45rem .95rem;
+      border-radius: 999px;
+      background: #f8fbff;
+      border: 1px solid rgba(21, 101, 192, .12);
+      color: #1565c0;
+      font-size: .95rem
+    }
+
+    .keyword-cloud a:hover {
+      text-decoration: none;
+      background: #eef5ff
+    }
+
+    .portrait-title h3 span {
+      line-height: 1.45;
+      display: inline-block
+    }
+
+    #research-focus .editorial-row {
+      display: grid;
+      grid-template-columns: 4rem minmax(0, 1fr);
+      gap: .75rem;
+      padding: .8rem 0;
+    }
+
+    #research-focus .editorial-label,
+    #research-focus .editorial-copy p {
+      margin: 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      align-items: stretch
+    }
+
+    #contact-map {
+      width: 100%;
+      min-height: 320px;
+      border-radius: 14px;
+      border: 1px solid rgba(21, 101, 192, .14);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, .06)
+    }
+  </style>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a class="brand" href="#about" aria-label="Chizhi Zhang, profile">
-        <img src="./logo/CCZlogo_180.png" width="40" height="40" alt="">Chizhi Zhang
-      </a>
-      <nav id="navbar-content" aria-label="Main">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="./src/">Code &amp; data</a>
-        <a href="#research-focus">News</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#experience">Background</a>
-        <a href="#contact">Contact</a>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main" class="page-wrapper"
+  data-wc-page-id="3976528693a0108357f4928017600865">
+  <script src="./assets/theme.js"></script>
+  <div class="page-header header--fixed">
+    <header>
+      <nav class="navbar navbar-expand-xl navbar-light compensate-for-scrollbar" id="navbar-main">
+        <div class="container-xl">
+          <div class="d-none d-xl-inline-flex">
+            <a class="navbar-brand" href="./index.html" style="display: flex; align-items: center;">
+              <img src="./logo/CCZlogo_512.png" width="150" height="150" alt="CCZ Logo"
+                style="margin-right: 10px;">
+              Chizhi Zhang
+            </a>
+          </div>
+          <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-content"
+            aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+            <span><i class="fas fa-bars"></i></span>
+          </button>
+          <div class="navbar-brand-mobile-wrapper d-inline-flex d-xl-none">
+            <a class="navbar-brand" href="./index.html" style="display: flex; align-items: center;">
+              <img src="./logo/CCZlogo_512.png" width="150" height="150" alt="CCZ Logo"
+                style="margin-right: 10px;">
+              Chizhi Zhang
+            </a>
+          </div>
+          <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+            <ul class="navbar-nav d-md-inline-flex">
+              <li class="nav-item"><a class="nav-link active" href="#about"
+                  data-target="#about">Profile</a></li>
+              <li class="nav-item"><a class="nav-link" href="#research-focus"
+                  data-target="#research-focus"><span>News</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#experience"
+                  data-target="#experience"><span>Appointments</span></a></li>
+              <li class="nav-item"><a class="nav-link nav-link-publications" href="#publications"
+                  data-target="#publications"><span>Publications</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#teaching"
+                  data-target="#teaching"><span>Teaching</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact"
+                  data-target="#contact"><span>Contact</span></a></li>
+            </ul>
+          </div>
+          <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+            <li class="nav-item theme-dropdown">
+              <a href="https://chizhizhang.github.io/#" class="nav-link js-theme-cycle" aria-label="Theme mode: Auto">
+                <i class="fas fa-circle-half-stroke js-theme-icon" aria-hidden="true"></i>
+                <span class="js-theme-text">Auto</span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </nav>
-      <div class="nav-actions">
-        <button type="button" class="theme" aria-label="Colour theme" hidden>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17Z" fill="currentColor" stroke="none"/></svg>
-          <span>Auto</span>
-        </button>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="navbar-content" hidden>Menu</button>
+    </header>
+  </div>
+  <div class="page-body"><span class="js-widget-page d-none"></span>
+    <section id="about" class="home-section wg-about-biography">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row about-layout">
+          <div class="col-12 col-lg-4 about-panel-col">
+            <div id="profile"><img class="avatar avatar-circle" width="350" height="350"
+                src="./logo/profile-photo.png" alt="Prof. Chizhi Chris Zhang">
+              <div class="portrait-title">
+                <h2>Prof. Chizhi Chris Zhang</h2>
+                <div class="profile-name-cn">&#24373;&#39347;&#30693; / &#24352;&#39536;&#30693;</div>
+                <h3 class="profile-role">Professor in Data Science</h3>
+                <h3 class="profile-role">PhD Supervisor in Signal Processing</h3>
+                <h3><a href="https://english.ucas.ac.cn/" target="_blank" rel="noopener"><span>University of Chinese
+                      Academy of Sciences (UCAS)</span></a></h3>
+                <h3><a href="http://english.ciomp.cas.cn/" target="_blank" rel="noopener"><span>The Changchun Institute
+                      of Optics, Fine Mechanics and Physics (CIOMP), Chinese Academy of Sciences (CAS)</span></a></h3>
+                <h3><a href="mailto:zhangchizhi@ciomp.ac.cn" target="_blank" rel="noopener"><span><i
+                        class="fas fa-envelope"></i> zhangchizhi@ciomp.ac.cn</span></a></h3>
+              </div>
+              <ul class="network-icon" aria-hidden="true">
+                <li>
+                  <a href="https://orcid.org/0000-0003-3182-7804" aria-label="ORCID">
+                    <i class="fab fa-orcid big-icon"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://scholar.google.com/scholar?q=%22Chizhi+Chris+Zhang%22" target="_blank" rel="noopener"
+                    aria-label="Google Scholar">
+                    <i class="ai ai-google-scholar big-icon"></i>
+                  </a>
+                </li>
+                <li><a href="https://twitter.com/chizhizhang" target="_blank" rel="noopener" aria-label="twitter"><i
+                      class="fab fa-twitter big-icon"></i></a></li>
+                <li>
+                  <a href="https://www.webofscience.com/wos/author/search" target="_blank" rel="noopener"
+                    aria-label="Web of Science">
+                    <i class="ai ai-clarivate big-icon"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.researchgate.net/search/researcher?q=Chizhi%20Chris%20Zhang" target="_blank"
+                    rel="noopener" aria-label="ResearchGate">
+                    <i class="ai ai-researchgate big-icon"></i>
+                  </a>
+                </li>
+                <li><a href="https://github.com/chizhizhang" target="_blank" rel="noopener" aria-label="github"><i
+                      class="fab fa-github big-icon"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/chizhizhang/" target="_blank" rel="noopener"
+                    aria-label="linkedin"><i class="fab fa-linkedin big-icon"></i></a></li>
+                <li>
+                  <a href="./CV/resume.pdf" aria-label="CV">
+                    <i class="fa-solid fa-file-lines big-icon"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-lg-8 about-panel-col">
+            <div class="overview-block">
+              <div class="overview-stage">
+                <div class="overview-stage-header">
+                  <div class="overview-heading">
+                    <h1>Biography</h1>
+                  </div>
+                  <aside class="overview-quote">
+                    <p class="overview-quote-text">"Numbers rule the universe."</p>
+                    <p class="overview-quote-source">Pythagoras</p>
+                  </aside>
+                </div>
+                <div class="article-style overview-copy">
+                  <p>His research focuses on algorithms, reliability engineering, and artificial intelligence, with an emphasis on predicting system degradation and supporting engineering decisions. He develops probabilistic models for lifetime prediction, optimisation methods for inspection and maintenance, and machine learning approaches for diagnosis and prognosis. His work combines mathematical modelling, scientific computing, and research software development, with applications to semiconductor lasers, optical components, and renewable energy systems.</p>
+                  <p>He received his PhD in Computer-Aided Engineering from the University of Greenwich in 2019. Before joining CIOMP in 2024, he held research positions at the University of Cambridge and the University of Hull, and served as a Lecturer at Hull.</p>
+                </div>
+                <div class="overview-keyline">
+                  <div class="overview-aside-label">Research Areas</div>
+                  <div class="overview-keywords">
+                    <span class="overview-keyword">Algorithms and Optimisation</span>
+                    <span class="overview-keyword">Reliability Engineering</span>
+                    <span class="overview-keyword">Artificial Intelligence</span>
+                  </div>
+                  <aside class="overview-admissions" aria-label="Admissions">
+                    <p>Our department does not admit international students.</p>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="research-focus" class="home-section wg-skills">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">News</h1>
+          </div>
+          <div class="col-12">
+            <div class="editorial-stack">
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2026">2026</time></div>
+                <div class="editorial-copy"><p>Two master's students received National Scholarships in 2026.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2026">2026</time></div>
+                <div class="editorial-copy"><p>Segmental Viterbi degradation modelling published in <em>Reliability Engineering &amp; System Safety</em> (<a href="https://doi.org/10.1016/j.ress.2026.113615">Zhang, Feng and Jiang, 2027</a>).</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2026">2026</time></div>
+                <div class="editorial-copy"><p>Our student paper received the Best Student Paper Award at SRSE 2026.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2026">2026</time></div>
+                <div class="editorial-copy"><p><a href="./lecture/2026PRML/">Pattern Recognition and Machine Learning</a> course materials are now available.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2026">2026</time></div>
+                <div class="editorial-copy"><p>VCSEL inspection optimisation published in <em>Reliability Engineering &amp; System Safety</em> (<a href="https://doi.org/10.1016/j.ress.2026.113039">Zhang, Feng and Zhang, 2027</a>).</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2025">2025</time></div>
+                <div class="editorial-copy"><p>Our portfolio optimisation paper received the Best Paper Award at DOCS 2025.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2025">2025</time></div>
+                <div class="editorial-copy"><p>Our AI-based laser reliability paper received the Best Paper Award at SRSE 2025.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2025">2025</time></div>
+                <div class="editorial-copy"><p>Our student paper received the Best Student Paper Award at SRSE 2025.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2025">2025</time></div>
+                <div class="editorial-copy"><p>Our optical maintenance study received Best Session Presentation at SRSE 2025.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2025">2025</time></div>
+                <div class="editorial-copy"><p>Recognised as a Jilin Province High-Level Talent (Category D).</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2024">2024</time></div>
+                <div class="editorial-copy"><p>Joined CIOMP, Chinese Academy of Sciences.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2024">2024</time></div>
+                <div class="editorial-copy"><p>Selected for the Changbai Talent Program for Overseas Young Talents.</p></div>
+              </div>
+              <div class="editorial-row">
+                <div class="editorial-label"><time datetime="2023">2023</time></div>
+                <div class="editorial-copy"><p>Selected for the Chinese Academy of Sciences Young Talents Program.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="home-section wg-experience">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div
+            class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">Academic Appointments</h1>
+          </div>
+          <div class="col-12">
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border exp-fill">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark">
+                          <img class="institution-logo" src="./logo/institutions/ciomp-emblem.png" width="124" height="124" alt="CIOMP"
+                            loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">Professor</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">The Changchun Institute
+                          of Optics, Fine Mechanics and Physics (CIOMP)</div>
+                        <div class="text-muted exp-meta">At CIOMP since 2024
+                          <span class="middot-divider"></span>
+                          <span>Changchun, China</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Conducts research in optical equipment reliability, physical performance modelling, lifetime
+                      prediction, and maintenance optimisation. Leads semiconductor laser ageing experiments and
+                      research software development, and teaches and supervises postgraduate researchers through UCAS.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark">
+                          <img class="institution-logo" src="./logo/institutions/university-of-hull.png" width="38" height="38"
+                            alt="University of Hull" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">Lecturer</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Hull</div>
+                        <div class="text-muted exp-meta">Mar 2023 - Dec 2023
+                          <span class="middot-divider"></span>
+                          <span>Hull, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Delivered teaching in engineering mathematics, fluid mechanics, programming,
+                      and control while supporting applied research in digital engineering.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark">
+                          <img class="institution-logo" src="./logo/institutions/university-of-hull.png" width="38" height="38"
+                            alt="University of Hull" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">Postdoctoral Research Fellow
+                        </div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Hull</div>
+                        <div class="text-muted exp-meta">Mar 2020 - Mar 2023
+                          <span class="middot-divider"></span>
+                          <span>Hull, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Worked on offshore wind energy research, simulation workflow development,
+                      blade lifetime assessment, and reliability-informed engineering analysis, including VOX-FE-based
+                      engineering workflows.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark institution-mark--muted">
+                          <img class="institution-logo" src="./logo/institutions/university-of-cambridge.png" width="419" height="491"
+                            alt="University of Cambridge" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">Research Fellow</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Cambridge
+                        </div>
+                        <div class="text-muted exp-meta">Sep 2019 - Mar 2020
+                          <span class="middot-divider"></span>
+                          <span>Cambridge, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Investigated computational methods for acoustophoretic separation of
+                      circulating tumor cells in a microfluidics research setting.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="home-section wg-experience">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div
+            class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">Education</h1>
+          </div>
+          <div class="col-12">
+            <p class="section-note">Formal degree study is listed together with clearly marked non-degree academic study and prior undergraduate study.</p>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border exp-fill">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card card-nondegree">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark institution-mark--warm">
+                          <img class="institution-logo" src="./logo/institutions/university-of-birmingham.png" width="38" height="38"
+                            alt="University of Birmingham" loading="lazy"></span></div>
+                      <div>
+                        <div class="timeline-note"><span class="education-tag">Non-degree study</span></div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">MA in Global Public Policy</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Birmingham</div>
+                        <div class="text-muted exp-meta">2024 - 2025
+                          <span class="middot-divider"></span>
+                          <span>Birmingham, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Academic coursework and writing experience; not listed as an awarded degree.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card card-nondegree">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark institution-mark--warm">
+                          <img class="institution-logo" src="./logo/institutions/university-of-hull.png" width="38" height="38"
+                            alt="University of Hull" loading="lazy"></span></div>
+                      <div>
+                        <div class="timeline-note"><span class="education-tag">Non-degree study</span></div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">BA in International Business</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Hull</div>
+                        <div class="text-muted exp-meta">2021 - 2024
+                          <span class="middot-divider"></span>
+                          <span>Hull, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Coursework and dissertation-style academic writing; not listed as an awarded degree.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark">
+                          <img class="institution-logo" src="./logo/institutions/university-of-greenwich.png" width="38" height="38"
+                            alt="University of Greenwich" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">PhD in
+                          Computer-Aided Engineering</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Greenwich</div>
+                        <div class="text-muted exp-meta">Dec 2014 - Jun 2019
+                          <span class="middot-divider"></span>
+                          <span>London, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Doctoral research on fatigue damage modelling, reliability assessment, and
+                      maintenance strategy for wind turbine composite blades.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark">
+                          <img class="institution-logo" src="./logo/institutions/university-of-bradford.png" width="38" height="38"
+                            alt="University of Bradford" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">MSc in Civil and Structural Engineering</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">University of Bradford</div>
+                        <div class="text-muted exp-meta">Sep 2013 - Dec 2014
+                          <span class="middot-divider"></span>
+                          <span>Bradford, UK</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Advanced training in engineering analysis, numerical methods, and computational modelling.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark institution-mark--muted">
+                          <img class="institution-logo" src="./logo/institutions/chongqing-university.png" width="32" height="32"
+                            alt="Chongqing University" loading="lazy"></span></div>
+                      <div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">BEng in Civil Engineering</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">Chongqing University</div>
+                        <div class="text-muted exp-meta">Sep 2009 - Jun 2013
+                          <span class="middot-divider"></span>
+                          <span>Chongqing, China</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Foundation in structural analysis, mechanics, and engineering computation,
+                      following an internal transfer from Management studies in 2009.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row experience">
+              <div class="col-auto text-center flex-column d-none d-sm-flex">
+                <div class="row h-50">
+                  <div class="col border-right">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
+                <div class="row h-50">
+                  <div class="col">&nbsp;</div>
+                  <div class="col">&nbsp;</div>
+                </div>
+              </div>
+              <div class="col py-2">
+                <div class="card card-prior-study">
+                  <div class="card-body">
+                    <div class="d-flex align-content-start">
+                      <div class="mr-2 mb-2"><span class="institution-mark institution-mark--muted">
+                          <img class="institution-logo" src="./logo/institutions/chongqing-university.png" width="32" height="32"
+                            alt="Chongqing University" loading="lazy"></span></div>
+                      <div>
+                        <div class="timeline-note"><span class="education-tag">Transferred major</span></div>
+                        <div class="section-subheading card-title exp-title text-muted my-0">Undergraduate Study in Management</div>
+                        <div class="section-subheading card-title exp-company text-muted my-0">Chongqing University</div>
+                        <div class="text-muted exp-meta">2008 - 2009
+                          <span class="middot-divider"></span>
+                          <span>Chongqing, China</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-text">Initial bachelor's study before transferring internally to Civil Engineering.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="publications" class="home-section wg-collection">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div
+            class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">Selected Publications</h1>
+          </div>
+          <div class="col-12">
+            <p class="section-note">Selected journal articles and refereed conference papers.</p>
+            <div class="editorial-panel">
+              <div class="publication-editorial-group">
+                <div class="publication-editorial-title">Selected Journal Articles</div>
+                <ol class="publication-editorial-list">
+                  <li>
+                    <span class="pub-title">Segmental Viterbi estimation using transition constraints for covariate-dependent hidden semi-Markov degradation models with right censoring</span>
+                    <span class="pub-meta">C. C. Zhang*, X. Feng, and J. Jiang, <em>Reliability Engineering &amp; System Safety</em>, vol. 278, Art. no. 113615, 2027. <a href="https://doi.org/10.1016/j.ress.2026.113615">Article</a> · <a href="./src/#segmental-viterbi">Code</a>.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Variable-length multiobjective optimization of inspection schedules for condition-based maintenance of vertical-cavity surface-emitting lasers under imperfect detection</span>
+                    <span class="pub-meta">C. C. Zhang*, X. Feng, and H. Zhang, <em>Reliability Engineering &amp; System Safety</em>, vol. 277, Art. no. 113039, 2027. <a href="https://www.sciencedirect.com/science/article/pii/S0951832026008483">ScienceDirect</a> · <a href="./src/">Data and scripts</a>.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Local optical feasibility maps for compound lens optimization under direct modulation transfer function constraints</span>
+                    <span class="pub-meta">C. C. Zhang, Y. Cui, J. Jiang, H. Lou, and L. Sheng*, <em>Optics Express</em>, vol. 34, no. 22, pp. 42924–42940, 2026. <a href="https://doi.org/10.1364/OE.614032">Article</a>.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Rapid stress birefringence mapping in mounted curved lenses with a curved-layer Jones approximation</span>
+                    <span class="pub-meta">C. C. Zhang*, S. Zhang, H. Lou, J. Jiang, L. Sheng, and G. Markou, <em>Optics Express</em>, vol. 34, no. 21, pp. 39011–39027, 2026. <a href="https://doi.org/10.1364/OE.614756">Article</a> · <a href="./src/#curved-layer-jones">Code</a>.</span>
+                  </li>
+
+                  <li>
+                    <span class="pub-title">Prefix Treatment and Bayesian Partial Pooling for Early-Stage Lifetime Prediction from Degradation Data</span>
+                    <span class="pub-meta">C. C. Zhang*, X. Feng, and J. Jiang, <em>Journal of Dynamics, Monitoring and Diagnostics</em>, vol. 5, no. 2, pp. 117–130, May 2026. <a href="https://ojs.istp-press.com/dmd/article/view/1320">Article</a>.</span>
+                  </li>
+                </ol>
+              </div>
+              <div class="publication-editorial-group">
+                <div class="publication-editorial-title">Selected Conference Papers</div>
+                <ol class="publication-editorial-list">
+                  <li>
+                    <span class="pub-title">Task-Aligned Variational CPAE with Stacking Ensemble Learning for CMP Material Removal Rate Prediction</span>
+                    <span class="pub-meta">X. Feng and C. C. Zhang, <em>International Conference on System Reliability and Safety Engineering (SRSE)</em>, pp. 146–151, 2026. Best Student Paper Award.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Evolving Portfolio Heuristics: A Self-Correcting LLM Framework for Portfolio Optimization</span>
+                    <span class="pub-meta">X. Chen, Z. Wang, and C. Zhang*, in <em>Proc. 2025 7th Int. Conf. Data-driven Optimization of Complex Systems (DOCS)</em>, pp. 540–545, 2025. Best Paper Award.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Reliability Analysis of Photovoltaic Modules Based on Joint Bayesian Model</span>
+                    <span class="pub-meta">C. C. Zhang, Z. Wang, K. F. Tee, and J. Jiang, in <em>Proc. 2025 16th Int. Conf. Reliability, Maintainability and Safety (ICRMS)</em>, pp. 143–147, 2025.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Integrating AI Agents with Classical Reliability Assessment via LLMs of Semiconductor Lasers</span>
+                    <span class="pub-meta">C. C. Zhang, T. Wang, and J. Jiang*, in <em>Proc. 7th Int. Conf. System Reliability and Safety Engineering (SRSE)</em>, pp. 283–289, 2025. Best Paper Award.</span>
+                  </li>
+                  <li>
+                    <span class="pub-title">Phase-Modulated LSTM for the Degradation Prediction of Chemical Mechanical Planarization</span>
+                    <span class="pub-meta">Z. Wang, C. C. Zhang*, X. Ke, T. Wang, and S. Zhang, in <em>Proc. 7th Int. Conf. System Reliability and Safety Engineering (SRSE)</em>, pp. 23–29, 2025. Best Student Paper Award.</span>
+                  </li>
+                </ol>
+              </div>
+            </div>
+            <a class="publication-portal" href="./activities/">
+              <div class="publication-portal-copy">
+                <div class="publication-portal-label">Academic Activities</div>
+                <p>Explore publications, talks, academic service, projects, software, teaching, and honours.</p>
+              </div>
+              <span class="publication-portal-link">
+                <span>View Activities</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="teaching" class="home-section wg-markdown">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div
+            class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">Teaching &amp; Supervision</h1>
+          </div>
+          <div class="col-12">
+            <div class="teaching-shell">
+              <article class="teaching-card teaching-card--record">
+                <div class="teaching-card-label">Teaching Record</div>
+                <div class="teaching-course-list">
+                  <div class="teaching-course-item teaching-course-item--featured teaching-course-item--portal">
+                    <div class="teaching-course-main">
+                      <div class="teaching-course-term">Fall 2026</div>
+                      <h3>Pattern Recognition and Machine Learning</h3>
+                    </div>
+                    <a class="teaching-course-button" href="./lecture/2026PRML/">
+                      <span>Open Course</span>
+                      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                  <div class="teaching-course-item teaching-course-item--featured teaching-course-item--portal">
+                    <div class="teaching-course-main">
+                      <div class="teaching-course-term">Spring 2026</div>
+                      <h3>Artificial Intelligence and Neural Networks</h3>
+                    </div>
+                    <a class="teaching-course-button" href="./lecture/2026AINN/">
+                      <span>Open Course</span>
+                      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                  <div class="teaching-course-item">
+                    <div class="teaching-course-term">Spring 2025</div>
+                    <div class="teaching-course-main">
+                      <h3>Artificial Intelligence and Neural Networks</h3>
+                    </div>
+                  </div>
+                  <div class="teaching-course-item">
+                    <div class="teaching-course-term">Spring 2023</div>
+                    <div class="teaching-course-main">
+                      <h3>Mathematics for Engineers</h3>
+                    </div>
+                  </div>
+                  <div class="teaching-course-item">
+                    <div class="teaching-course-term">2022</div>
+                    <div class="teaching-course-main">
+                      <h3>Fluid Mechanics and Finite Element Method</h3>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="teaching-card">
+                <div class="teaching-card-label">Supervision Record (until 2026)</div>
+                <div class="supervision-metrics">
+                  <div class="supervision-metric">
+                    <strong>1</strong>
+                    <span>PhD in progress</span>
+                  </div>
+                  <div class="supervision-metric">
+                    <strong>7</strong>
+                    <span>Master's students in progress</span>
+                  </div>
+                  <div class="supervision-metric">
+                    <strong>2</strong>
+                    <span>Master's students completed</span>
+                  </div>
+                </div>
+                <p class="supervision-note">The two completed master's students continued to doctoral study at UCAS.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="home-section wg-contact">
+      <div class="home-section-bg"></div>
+      <div class="container">
+        <div class="row">
+          <div
+            class="section-heading col-12 mb-4 d-flex flex-column align-items-start">
+            <h1 class="mb-0">Contact</h1>
+          </div>
+          <div class="col-12">
+            <div class="contact-grid">
+              <div class="editorial-stack">
+                <div class="editorial-row">
+                  <div class="editorial-label">Email</div>
+                  <div class="editorial-copy">
+                    <p><a href="mailto:zhangchizhi@ciomp.ac.cn">zhangchizhi@ciomp.ac.cn</a></p>
+                  </div>
+                </div>
+                <div class="editorial-row">
+                  <div class="editorial-label">Institution</div>
+                  <div class="editorial-copy">
+                    <p>Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun, China.</p>
+                  </div>
+                </div>
+                <div class="editorial-row">
+                  <div class="editorial-label">Address</div>
+                  <div class="editorial-copy">
+                    <p>3888 Dong Nanhu Road, Changchun, Jilin 130033, China.</p>
+                    <p><a href="https://ditu.amap.com/place/B01AF08N1I" target="_blank" rel="noopener">Open in Amap</a></p>
+                  </div>
+                </div>
+              </div>
+              <div id="contact-map" aria-label="CIOMP location at 3888 Dong Nanhu Road, Changchun"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="page-footer">
+    <div class="container">
+      <footer class="site-footer">
+        <p class="powered-by copyright-license-text footer-clean">&copy; Prof. Chizhi Chris Zhang 2026. Academic homepage.
+        </p>
+      </footer>
+    </div>
+  </div>
+  <script src="./assets/vendor-bundle.js"></script>
+  <script src="./assets/imagesloaded.js"
+    integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc="></script>
+  <script src="./assets/isotope.js"
+    integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew=="></script>
+  <script src="./assets/fancybox.js"
+    integrity="sha512-uURl+ZXMBrF4AwGaWmEetzrd+J5/8NRkWAvJx5sbPSSuOb0bZLqf+tOzniObO00BjHa/dD7gub9oCGMLPQHtQA=="></script>
+  <script src="./assets/leaflet.js" integrity=""></script>
+  <script id="page-data" type="application/json">{"use_headroom":false}</script>
+  <script src="./assets/wowchemy.js"></script>
+  <script src="./assets/wowchemy-map.js" type="module"></script>
+  <script>
+    document.addEventListener(
+      "keyup",
+      function (event) {
+        if (event.key === "/") {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+        }
+      },
+      true
+    );
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const publicationsLink = document.querySelector('.nav-link-publications[data-target="#publications"]');
+      const publicationsSection = document.querySelector("#publications");
+      const themeCycleButton = document.querySelector(".js-theme-cycle");
+      const themeSystemQuery = window.matchMedia("(prefers-color-scheme: dark)");
+      const THEME_PREF_VERSION_KEY = "wcThemePrefVersion";
+      const THEME_PREF_VERSION_VALUE = "2026-04-auto-default";
+      const mapContainer = document.querySelector("#contact-map");
+
+      const getSystemThemeName = function () {
+        return themeSystemQuery.matches ? "Dark" : "Light";
+      };
+
+      const migrateThemePreference = function () {
+        const savedVersion = localStorage.getItem(THEME_PREF_VERSION_KEY);
+        if (savedVersion !== THEME_PREF_VERSION_VALUE) {
+          localStorage.setItem("wcTheme", "2");
+          localStorage.setItem(THEME_PREF_VERSION_KEY, THEME_PREF_VERSION_VALUE);
+        }
+      };
+
+      const applyThemeMode = function (mode) {
+        const isDark = mode === 1 || (mode === 2 && themeSystemQuery.matches);
+
+        document.body.classList.toggle("dark", isDark);
+        localStorage.setItem("wcTheme", String(mode));
+
+        if (!themeCycleButton) return;
+        const themeIcon = themeCycleButton.querySelector(".js-theme-icon");
+        const themeText = themeCycleButton.querySelector(".js-theme-text");
+        if (!themeIcon || !themeText) return;
+
+        if (mode === 0) {
+          themeIcon.className = "fas fa-sun js-theme-icon";
+          themeText.textContent = "Light";
+          themeCycleButton.dataset.themeMode = "light";
+          themeCycleButton.setAttribute("aria-label", "Theme mode: Light");
+          themeCycleButton.setAttribute("title", "Light mode");
+        } else if (mode === 1) {
+          themeIcon.className = "fas fa-moon js-theme-icon";
+          themeText.textContent = "Dark";
+          themeCycleButton.dataset.themeMode = "dark";
+          themeCycleButton.setAttribute("aria-label", "Theme mode: Dark");
+          themeCycleButton.setAttribute("title", "Dark mode");
+        } else {
+          const systemThemeName = getSystemThemeName();
+          themeIcon.className = "fas fa-circle-half-stroke js-theme-icon";
+          themeText.textContent = "Auto";
+          themeCycleButton.dataset.themeMode = "auto";
+          themeCycleButton.setAttribute("aria-label", "Theme mode: Auto, following system " + systemThemeName);
+          themeCycleButton.setAttribute("title", "Auto mode: follows system theme");
+        }
+      };
+
+      const updateThemeFromStoredMode = function () {
+        const savedMode = parseInt(localStorage.getItem("wcTheme") || "2", 10);
+        const currentMode = Number.isNaN(savedMode) ? 2 : savedMode;
+        applyThemeMode(currentMode);
+      };
+
+      if (themeCycleButton) {
+        migrateThemePreference();
+
+        themeCycleButton.addEventListener("click", function (event) {
+          event.preventDefault();
+          const currentMode = parseInt(localStorage.getItem("wcTheme") || "2", 10);
+          const safeMode = Number.isNaN(currentMode) ? 2 : currentMode;
+          const nextMode = safeMode === 0 ? 1 : safeMode === 1 ? 2 : 0;
+          applyThemeMode(nextMode);
+        });
+
+        updateThemeFromStoredMode();
+        const onSystemThemeChange = function () {
+          const currentMode = parseInt(localStorage.getItem("wcTheme") || "2", 10);
+          if ((Number.isNaN(currentMode) ? 2 : currentMode) === 2) {
+            applyThemeMode(2);
+          }
+        };
+
+        if (typeof themeSystemQuery.addEventListener === "function") {
+          themeSystemQuery.addEventListener("change", onSystemThemeChange);
+        } else if (typeof themeSystemQuery.addListener === "function") {
+          themeSystemQuery.addListener(onSystemThemeChange);
+        }
+      }
+
+      if (mapContainer && window.L) {
+        const ciompLocation = [43.847411, 125.400904];
+        const map = L.map("contact-map", { scrollWheelZoom: false }).setView(ciompLocation, 10);
+
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+        const ciompMarker = L.divIcon({
+          className: "ciomp-map-marker",
+          html: '<span aria-hidden="true"></span>',
+          iconSize: [24, 24],
+          iconAnchor: [12, 12],
+          popupAnchor: [0, -14]
+        });
+        L.marker(ciompLocation, { icon: ciompMarker, title: "CIOMP — 3888 Dong Nanhu Road" }).addTo(map)
+          .bindPopup("<strong>CIOMP, Chinese Academy of Sciences</strong><br>3888 Dong Nanhu Road, Changchun");
+      }
+
+      if (!publicationsLink || !publicationsSection) return;
+
+      const syncPublicationsNavState = function () {
+        const rect = publicationsSection.getBoundingClientRect();
+        const active = rect.top <= 140 && rect.bottom > 180;
+        publicationsLink.classList.toggle("active", active);
+      };
+
+      document.addEventListener("scroll", syncPublicationsNavState, { passive: true });
+      window.addEventListener("resize", syncPublicationsNavState);
+      syncPublicationsNavState();
+    });
+  </script>
+  <div id="modal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Cite</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">脳</span></button>
+        </div>
+        <div class="modal-body">
+          <pre><code></code></pre>
+        </div>
+        <div class="modal-footer"><a class="btn btn-outline-primary my-1 js-copy-cite"
+            href="https://chizhizhang.github.io/#" target="_blank"><i class="fas fa-copy"></i> Copy
+          </a><a class="btn btn-outline-primary my-1 js-download-cite" href="https://chizhizhang.github.io/#"
+            target="_blank"><i class="fas fa-download"></i> Download</a>
+          <div id="modal-error"></div>
+        </div>
       </div>
     </div>
-  </header>
-
-  <main id="main">
-    <section id="about" class="wrap introduction" aria-labelledby="name">
-      <div class="identity">
-        <h1 id="name">Chizhi Chris Zhang <span lang="zh-Hans">张驰知</span></h1>
-        <p class="position">Professor in Data Science</p>
-        <p class="affiliation"><a href="https://english.ciomp.cas.cn/">Changchun Institute of Optics, Fine Mechanics and Physics</a><br>Chinese Academy of Sciences</p>
-      </div>
-      <div class="portrait" id="profile">
-        <img src="./logo/profile-photo.png" width="270" height="270" alt="Chizhi Chris Zhang at his workstation" fetchpriority="high">
-      </div>
-      <div class="biography" aria-label="Biography">
-        <p>My research in <strong>reliability engineering</strong> began with fatigue in offshore wind turbine blades and now focuses on the ageing of semiconductor lasers. I study how to estimate a component’s remaining life from early signs of degradation and how uncertainty in that estimate should guide inspections.</p>
-        <p>I also work on data mining and artificial intelligence for semiconductor manufacturing, and on numerical methods for optical design.</p>
-      </div>
-      <nav class="profile-links" aria-label="Academic profiles and contact">
-        <a class="cv-link" href="./CV/resume.pdf">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>
-          Curriculum vitae
-        </a>
-        <a href="mailto:zhangchizhi@ciomp.ac.cn">Email</a>
-        <a href="https://scholar.google.com/scholar?q=%22Chizhi+Chris+Zhang%22">Google Scholar</a>
-        <a href="https://orcid.org/0000-0003-3182-7804">ORCID</a>
-        <a href="https://github.com/chizhizhang">GitHub</a>
-      </nav>
-    </section>
-
-    <section id="research" class="research" aria-labelledby="research-heading">
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 id="research-heading">Research interests</h2>
-        </div>
-        <div class="themes">
-          <article>
-            <svg class="research-sketch" viewBox="0 0 108 52" role="img" aria-label="Schematic of degradation trajectories with incomplete observations">
-              <path class="guide" d="M2 38H106" stroke-dasharray="3 4"/>
-              <path class="secondary" d="M3 8C23 8 36 14 51 27S83 42 105 45M3 8C31 9 52 10 74 21S94 30 105 35"/>
-              <path d="M3 8C22 8 34 10 46 16S61 25 72 30"/>
-              <path d="M72 30Q89 39 105 40" stroke-dasharray="3 4"/>
-              <circle class="point" cx="72" cy="30" r="3.3"/>
-            </svg>
-            <h3>Reliability engineering</h3>
-            <p>I use Bayesian inference to predict laser lifetimes from short ageing tests. I also study how missed detections and false alarms change the optimal timing of inspections.</p>
-          </article>
-          <article>
-            <svg class="research-sketch" viewBox="0 0 108 52" role="img" aria-label="Schematic linking process observations to groups of equipment components">
-              <path class="secondary" d="M6 9L39 15 6 26 39 36 6 43M39 15L71 8 39 36 71 44 39 15M71 8L101 26 71 44"/>
-              <path d="M6 26L39 15 71 25 101 26M39 36L71 25"/>
-              <g fill="currentColor" stroke="none"><circle cx="6" cy="9" r="2.8"/><circle cx="6" cy="26" r="2.8"/><circle cx="6" cy="43" r="2.8"/><circle cx="39" cy="15" r="3.5"/><circle cx="39" cy="36" r="3.5"/><circle cx="71" cy="8" r="2.8"/><circle cx="71" cy="25" r="3.5"/><circle cx="71" cy="44" r="2.8"/></g>
-              <circle class="point" cx="101" cy="26" r="4"/>
-            </svg>
-            <h3>Data mining &amp; AI</h3>
-            <p>I develop machine learning methods for virtual metrology, combining process records with hypergraphs of equipment components to estimate material removal rates during wafer polishing.</p>
-          </article>
-          <article>
-            <svg class="research-sketch" viewBox="0 0 108 52" role="img" aria-label="Rays converging through a lens">
-              <path class="secondary" d="M1 26H107" stroke-dasharray="3 4"/>
-              <path class="secondary" d="M39 2Q26 26 39 50Q52 26 39 2Z" fill="currentColor" fill-opacity=".06"/>
-              <path d="M2 9H39L103 30M2 43H39L103 22M2 17H39L103 28M2 35H39L103 24"/>
-              <path class="guide" d="M91 5V47" stroke-dasharray="3 4"/>
-              <circle class="point" cx="91" cy="26" r="3.7"/>
-            </svg>
-            <h3>Computational optics</h3>
-            <p>I study how polarisation and phase correction affect image quality, and how the choice of sampling grid can change the ranking of competing optical designs.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="publications" class="wrap ruled" aria-labelledby="publications-heading">
-      <div class="section-heading">
-        <h2 id="publications-heading">Selected publications</h2>
-        <a class="forward" href="./activities/">All publications</a>
-      </div>
-      <ol class="paper-list">
-        <li id="viterbi">
-          <span class="pub-year">2027</span>
-          <div>
-            <h3><a href="https://doi.org/10.1016/j.ress.2026.113615">Segmental Viterbi estimation using transition constraints for covariate-dependent hidden semi-Markov degradation models with right censoring</a></h3>
-            <p class="authors"><strong>C. C. Zhang</strong>*, X. Feng, and J. Jiang</p>
-            <p><cite>Reliability Engineering &amp; System Safety</cite>, 278, 113615.</p>
-          </div>
-        </li>
-        <li id="inspection">
-          <span class="pub-year">2027</span>
-          <div>
-            <h3><a href="https://doi.org/10.1016/j.ress.2026.113039">Variable-length multiobjective optimization of inspection schedules for condition-based maintenance of vertical-cavity surface-emitting lasers under imperfect detection</a></h3>
-            <p class="authors"><strong>C. C. Zhang</strong>*, X. Feng, and H. Zhang</p>
-            <p><cite>Reliability Engineering &amp; System Safety</cite>, 277, 113039.</p>
-          </div>
-        </li>
-        <li id="metrology">
-          <span class="pub-year">2026</span>
-          <div>
-            <h3><a href="https://doi.org/10.1109/TSM.2026.3763608">Residual Fusion of Process Records and Component Hypergraphs for Virtual Metrology in Chemical Mechanical Planarization</a></h3>
-            <p class="authors">X. Feng and <strong>C. C. Zhang</strong>*</p>
-            <p><cite>IEEE Transactions on Semiconductor Manufacturing</cite>.</p>
-          </div>
-        </li>
-        <li id="thresholds">
-          <span class="pub-year">2026</span>
-          <div>
-            <h3><a href="https://doi.org/10.1002/qre.70534">Reference Boundary Consistency in Threshold Forecasting From Blue Laser Aging Data</a></h3>
-            <p class="authors"><strong>C. C. Zhang</strong>, X. Ke, H. Lou, W. Liao*, and J. Jiang*</p>
-            <p><cite>Quality and Reliability Engineering International</cite>, e70534.</p>
-          </div>
-        </li>
-        <li id="pupil">
-          <span class="pub-year">2026</span>
-          <div>
-            <h3><a href="https://doi.org/10.1364/OE.622294">Reference pupil correction for diffraction transfer and optical candidate selection</a></h3>
-            <p class="authors"><strong>C. C. Zhang</strong>, Y. Cui, H. Lou, J. Jiang, and L. Sheng*</p>
-            <p><cite>Optics Express</cite>.</p>
-          </div>
-        </li>
-        <li id="blades">
-          <span class="pub-year">2021</span>
-          <div>
-            <h3><a href="https://doi.org/10.1061/(ASCE)AS.1943-5525.0001260">Reliability-based lifetime fatigue damage assessment of offshore composite wind turbine blades</a></h3>
-            <p class="authors"><strong>C. Zhang</strong>, H. P. Chen*, K. F. Tee, and D. Liang</p>
-            <p><cite>Journal of Aerospace Engineering</cite>, 34(3), 04021019. <span class="distinction">Editor’s Choice</span></p>
-          </div>
-        </li>
-      </ol>
-      <p class="meta pub-note">* Corresponding author</p>
-    </section>
-
-    <section id="research-focus" class="wrap ruled news" aria-labelledby="news-heading">
-      <div class="section-heading">
-        <h2 id="news-heading">News</h2>
-        <a class="forward" href="./activities/">Academic activities</a>
-      </div>
-      <ul class="news-list">
-        <li><time datetime="2026">2026</time><p>Our paper on <a href="https://doi.org/10.1109/SRSE70977.2026.11694881">predicting material removal rates in wafer polishing</a> received the Best Student Paper Award at SRSE.</p></li>
-        <li><time datetime="2026">2026</time><p>I presented “Laser Degradation and Remaining Useful Life Inference” at the 17th International Conference on Reliability, Maintainability and Safety in Guangzhou.</p></li>
-        <li><time datetime="2026">2026</time><p>Two of my master’s students received National Scholarships.</p></li>
-      </ul>
-      <details class="earlier">
-        <summary>Earlier news</summary>
-        <ul class="news-list">
-          <li><time datetime="2025">2025</time><p>Our papers on <a href="https://doi.org/10.1109/DOCS67533.2025.11200704">portfolio optimisation</a> and <a href="https://doi.org/10.1109/SRSE67406.2025.11357401">AI agents for laser reliability</a> received Best Paper Awards at DOCS and SRSE. Our students also received Best Student Paper and Best Session Presentation honours at SRSE.</p></li>
-          <li><time datetime="2025">2025</time><p>Recognised as a Jilin Province High-Level Talent (Category D).</p></li>
-          <li><time datetime="2024">2024</time><p>Joined CIOMP, Chinese Academy of Sciences. Selected for the Changbai Talent Program for Overseas Young Talents.</p></li>
-          <li><time datetime="2023">2023</time><p>Selected for the Chinese Academy of Sciences Young Talents Program.</p></li>
-        </ul>
-      </details>
-    </section>
-
-    <section id="teaching" class="wrap ruled" aria-labelledby="teaching-heading">
-      <div class="section-heading">
-        <h2 id="teaching-heading">Teaching &amp; supervision</h2>
-        <a class="forward" href="./activities/#teaching">Teaching record</a>
-      </div>
-      <div class="teaching-grid">
-        <div class="courses">
-          <h3>Graduate courses</h3>
-          <a href="./lecture/2026PRML/">
-            <span>Pattern Recognition and Machine Learning</span>
-            <small>Autumn 2026</small>
-          </a>
-          <a href="./lecture/2026AINN/">
-            <span>Artificial Intelligence and Neural Networks</span>
-            <small>Spring 2025 &amp; 2026</small>
-          </a>
-          <p class="meta">At the University of Hull, I taught engineering mathematics, fluid mechanics and the finite element method.</p>
-        </div>
-        <div class="supervision">
-          <h3>Research supervision</h3>
-          <p>I am a PhD supervisor in Signal Processing at the <a href="https://english.ucas.ac.cn/">University of Chinese Academy of Sciences</a> (UCAS). I supervise or co-supervise one doctoral student and seven master’s students. Two of my former master’s students are pursuing PhDs at UCAS.</p>
-          <p class="meta"><strong>Admissions.</strong> Our department does not admit international students.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="wrap ruled" aria-labelledby="experience-heading">
-      <div class="section-heading">
-        <h2 id="experience-heading">Academic background</h2>
-        <a class="forward" href="./CV/resume.pdf">Curriculum vitae</a>
-      </div>
-      <div class="background-grid">
-        <div>
-          <h3>Appointments</h3>
-          <dl class="record-list">
-            <div><dt>CIOMP, Chinese Academy of Sciences</dt><dd>Professor in Data Science<br>Joined CIOMP in 2024</dd></div>
-            <div><dt>University of Hull</dt><dd>Lecturer · 2023<br>Postdoctoral Research Fellow · 2020–2023</dd></div>
-            <div><dt>University of Cambridge</dt><dd>Research Fellow · 2019–2020</dd></div>
-          </dl>
-          <p class="meta">Before joining CIOMP, I studied the fatigue life of offshore wind turbine blades at Hull and the use of acoustic waves to separate cells at Cambridge.</p>
-        </div>
-        <div id="education">
-          <h3>Education</h3>
-          <dl class="record-list">
-            <div><dt>PhD in Computer-Aided Engineering</dt><dd>University of Greenwich · 2019</dd></div>
-            <div><dt>MSc in Civil and Structural Engineering</dt><dd>University of Bradford · 2014</dd></div>
-            <div><dt>BEng in Civil Engineering</dt><dd>Chongqing University · 2013</dd></div>
-          </dl>
-          <details class="earlier">
-            <summary>Additional study</summary>
-            <p>Non-degree study in Global Public Policy at the University of Birmingham (2024–2025) and International Business at the University of Hull (2021–2024). I studied Management at Chongqing University in 2008–2009 before transferring to Civil Engineering.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact" aria-labelledby="contact-heading">
-      <div class="wrap contact-grid">
-        <div>
-          <h2 id="contact-heading">Contact</h2>
-          <a class="email" href="mailto:zhangchizhi@ciomp.ac.cn">zhangchizhi@ciomp.ac.cn</a>
-          <address>
-            Advanced Computing and Digital Technology Research Centre<br>
-            Changchun Institute of Optics, Fine Mechanics and Physics<br>
-            Chinese Academy of Sciences<br>
-            3888 Dong Nanhu Road, Changchun, Jilin 130033, China
-          </address>
-          <a class="external" href="https://www.google.com/maps/search/?api=1&amp;query=Changchun%20Institute%20of%20Optics%2C%20Fine%20Mechanics%20and%20Physics%2C%203888%20Dong%20Nanhu%20Road%2C%20Changchun%2C%20China" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
-        </div>
-        <div id="contact-map" aria-label="Location of CIOMP in Changchun"></div>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap site-footer">
-    <p>© 2026 Chizhi Chris Zhang</p>
-    <nav aria-label="Additional profiles">
-      <a href="https://www.researchgate.net/search/researcher?q=Chizhi%20Chris%20Zhang">ResearchGate</a>
-      <a href="https://www.linkedin.com/in/chizhizhang/">LinkedIn</a>
-      <a href="https://twitter.com/chizhizhang">X</a>
-    </nav>
-    <a href="#top">Back to top ↑</a>
-  </footer>
+  </div>
+  <script src="./assets/wowchemy-publication.js"
+    type="module"></script>
 </body>
 </html>
