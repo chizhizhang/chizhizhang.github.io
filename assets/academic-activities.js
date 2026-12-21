@@ -1,26 +1,41 @@
 'use strict';
-const activitySearch = document.getElementById('activity-search');
-const activitySections = Array.from(document.querySelectorAll('.activity-section'));
-const activityRecords = Array.from(document.querySelectorAll('.activity-record'));
-const activityResults = document.getElementById('activity-results');
-const activityNavigation = document.querySelector('.activity-navigation');
-if (window.matchMedia('(max-width: 991.98px)').matches) activityNavigation.open = false;
+
+const search = document.getElementById('activity-search');
+const sections = [...document.querySelectorAll('.activity-section')];
+const navigation = document.querySelector('.activity-navigation');
+const counter = document.getElementById('activity-results');
+const records = [...document.querySelectorAll('.activity-record')].map(element => {
+  const links = [...element.querySelectorAll('a')].map(link => link.getAttribute('href'));
+  const terms = [element.textContent, ...links].join(' ').toLowerCase().replace(/\s+/g, ' ');
+  return {element, terms};
+});
+
 function filterActivities() {
-  const query = activitySearch.value.trim().toLocaleLowerCase();
-  let visible = 0;
-  for (const record of activityRecords) {
-    record.hidden = query !== '' && !record.textContent.toLocaleLowerCase().includes(query);
-    if (!record.hidden) visible++;
+  const query = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const {element, terms} of records) {
+    element.hidden = !query.every(word => terms.includes(word));
+    if (!element.hidden) count++;
   }
-  for (const section of activitySections) {
-    section.hidden = !Array.from(section.querySelectorAll('.activity-record')).some(record => !record.hidden);
+  for (const section of sections) {
+    section.hidden = !section.querySelector('.activity-record:not([hidden])');
   }
-  activityResults.textContent = query ? `${visible} of ${activityRecords.length} records` : `${activityRecords.length} records`;
-  document.getElementById('activity-empty').hidden = visible !== 0;
+  counter.textContent = query.length ? count + ' of ' + records.length + ' records' : records.length + ' records';
+  document.getElementById('activity-empty').hidden = count > 0;
 }
-activitySearch.addEventListener('input', filterActivities);
-activityNavigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  if (activitySearch.value) { activitySearch.value = ''; filterActivities(); }
-  if (window.matchMedia('(max-width: 991.98px)').matches) activityNavigation.open = false;
-}));
+search.addEventListener('input', filterActivities);
+const narrow = window.matchMedia('(max-width: 980px)');
+function fitNavigation() {
+  navigation.open = !narrow.matches;
+}
+fitNavigation();
+narrow.addEventListener('change', fitNavigation);
+navigation.addEventListener('click', event => {
+  if (!event.target.closest('a')) return;
+  if (search.value) {
+    search.value = '';
+    filterActivities();
+  }
+  if (narrow.matches) navigation.open = false;
+});
 filterActivities();
