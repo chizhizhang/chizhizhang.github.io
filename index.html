@@ -155,6 +155,16 @@
       display: inline-block
     }
 
+    @media (min-width: 1200px) and (max-width: 1299px) {
+      #navbar-content .nav-link {
+        padding-inline: clamp(.48rem, 7vw - 74px, .82rem) !important;
+      }
+    }
+
+    #navbar-content .nav-link:focus:not(:focus-visible):not(.active):not(:hover) {
+      background: transparent;
+    }
+
     #research-focus .editorial-row {
       display: grid;
       grid-template-columns: 4rem minmax(0, 1fr);
@@ -184,7 +194,7 @@
   </style>
 </head>
 
-<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main" class="page-wrapper"
+<body id="top" class="page-wrapper"
   data-wc-page-id="3976528693a0108357f4928017600865">
   <script src="./assets/theme.js"></script>
   <div class="page-header header--fixed">
@@ -217,7 +227,9 @@
                   data-target="#research-focus"><span>News</span></a></li>
               <li class="nav-item"><a class="nav-link" href="#experience"
                   data-target="#experience"><span>Appointments</span></a></li>
-              <li class="nav-item"><a class="nav-link nav-link-publications" href="#publications"
+              <li class="nav-item"><a class="nav-link" href="#education"
+                  data-target="#education"><span>Education</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#publications"
                   data-target="#publications"><span>Publications</span></a></li>
               <li class="nav-item"><a class="nav-link" href="#teaching"
                   data-target="#teaching"><span>Teaching</span></a></li>
@@ -357,10 +369,6 @@
               <div class="editorial-row">
                 <div class="editorial-label"><time datetime="2026">2026</time></div>
                 <div class="editorial-copy"><p>Our <a href="https://doi.org/10.1016/j.ress.2026.113039">study of inspection schedules for semiconductor lasers</a> appeared online in <em>Reliability Engineering &amp; System Safety</em>.</p></div>
-              </div>
-              <div class="editorial-row">
-                <div class="editorial-label"><time datetime="2026">2026</time></div>
-                <div class="editorial-copy"><p>I presented “Laser Degradation and Remaining Useful Life Inference” at ICRMS 2026 in Guangzhou.</p></div>
               </div>
               <div class="editorial-row">
                 <div class="editorial-label"><time datetime="2025">2025</time></div>
@@ -974,6 +982,54 @@
       </footer>
     </div>
   </div>
+  <script>
+    // Track the section under the fixed header independently of maps and other late-loading assets.
+    (() => {
+      const header = document.getElementById('navbar-main');
+      const items = Array.from(header.querySelectorAll('#navbar-content a[href^="#"]'), link => ({
+        link,
+        section: document.getElementById(link.hash.slice(1))
+      })).filter(item => item.section);
+      if (!items.length) return;
+
+      let selected;
+      let pending = false;
+      function syncSection() {
+        pending = false;
+        const page = document.scrollingElement || document.documentElement;
+        const atEnd = page.scrollTop + page.clientHeight >= page.scrollHeight - 2;
+        const marker = header.getBoundingClientRect().bottom + Math.min(page.clientHeight * 0.24, 175);
+        let current = items[0];
+        for (const item of items) {
+          if (!atEnd && item.section.getBoundingClientRect().top > marker) break;
+          current = item;
+        }
+        if (current === selected) return;
+        selected = current;
+        for (const item of items) {
+          const active = item === current;
+          item.link.classList.toggle('active', active);
+          if (active) item.link.setAttribute('aria-current', 'location');
+          else item.link.removeAttribute('aria-current');
+        }
+      }
+      function scheduleSync() {
+        if (pending) return;
+        pending = true;
+        requestAnimationFrame(syncSection);
+      }
+      window.addEventListener('scroll', scheduleSync, { passive: true });
+      for (const event of ['resize', 'pageshow', 'hashchange', 'load']) {
+        window.addEventListener(event, scheduleSync);
+      }
+      if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(scheduleSync);
+        observer.observe(header);
+        for (const item of items) observer.observe(item.section);
+      }
+      syncSection();
+    })();
+  </script>
   <script src="./assets/vendor-bundle.js"></script>
   <script src="./assets/imagesloaded.js"
     integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc="></script>
@@ -998,8 +1054,6 @@
     );
 
     document.addEventListener("DOMContentLoaded", function () {
-      const publicationsLink = document.querySelector('.nav-link-publications[data-target="#publications"]');
-      const publicationsSection = document.querySelector("#publications");
       const themeCycleButton = document.querySelector(".js-theme-cycle");
       const themeSystemQuery = window.matchMedia("(prefers-color-scheme: dark)");
       const THEME_PREF_VERSION_KEY = "wcThemePrefVersion";
@@ -1102,18 +1156,6 @@
         L.marker(ciompLocation, { icon: ciompMarker, title: "CIOMP — 3888 Dong Nanhu Road" }).addTo(map)
           .bindPopup("<strong>CIOMP, Chinese Academy of Sciences</strong><br>3888 Dong Nanhu Road, Changchun");
       }
-
-      if (!publicationsLink || !publicationsSection) return;
-
-      const syncPublicationsNavState = function () {
-        const rect = publicationsSection.getBoundingClientRect();
-        const active = rect.top <= 140 && rect.bottom > 180;
-        publicationsLink.classList.toggle("active", active);
-      };
-
-      document.addEventListener("scroll", syncPublicationsNavState, { passive: true });
-      window.addEventListener("resize", syncPublicationsNavState);
-      syncPublicationsNavState();
     });
   </script>
   <div id="modal" class="modal fade" role="dialog">
