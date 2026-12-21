@@ -19,8 +19,8 @@
 .activity-navigation a { display: block; padding: .42rem .25rem; color: #416687; font-size: .84rem; line-height: 1.4; }
 .activity-navigation a:hover { color: #1565c0; }
 .activity-section { scroll-margin-top: 90px; }
-.activity-record-heading { display: flex; align-items: baseline; gap: .7rem; margin-bottom: .35rem; }
-.activity-record-heading h3 { margin: 0; color: #173759; font-size: 1.02rem; font-weight: 700; line-height: 1.55; }
+.activity-record-heading { display: flex; align-items: baseline; gap: .7rem; margin-bottom: .23rem; }
+.activity-record-heading h3 { margin: 0; color: #173759; font-size: 1.02rem; font-weight: 700; line-height: 1.41; }
 .activity-year { flex: 0 0 auto; color: #527da3; font-size: .8rem; font-weight: 600; }
 .activity-record .publication-record-meta { overflow-wrap: anywhere; }
 .activity-search-wrap { margin-top: 1.15rem; }

@@ -281,9 +281,10 @@ img.institution-logo[src$="chongqing-university.png"] {
 
 .pub-title {
   display: block;
-  margin-bottom: .3rem;
+  margin-bottom: .18rem;
   color: #0f172a;
   font-weight: 600;
+  line-height: 1.46;
 }
 
 .pub-meta {
@@ -506,10 +507,11 @@ img.institution-logo[src$="chongqing-university.png"] {
 .publication-editorial-list {
   margin: 0;
   padding-left: 1.35rem;
+  line-height: 1.48;
 }
 
 .publication-editorial-list li + li {
-  margin-top: 1rem;
+  margin-top: .78rem;
 }
 
 .publication-editorial-list li::marker {
@@ -539,13 +541,14 @@ img.institution-logo[src$="chongqing-university.png"] {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.08rem;
   font-weight: 600;
+  line-height: 1.42;
 }
 
 .editorial-copy,
 .editorial-copy p,
 .editorial-copy li {
   color: #556273;
-  line-height: 1.76;
+  line-height: 1.50;
 }
 
 .editorial-copy ul {
@@ -819,8 +822,8 @@ body {
 }
 
 .publication-editorial-group + .publication-editorial-group {
-  margin-top: 1.75rem;
-  padding-top: 1.15rem;
+  margin-top: 1.25rem;
+  padding-top: .9rem;
   border-top: 1px solid rgba(70, 136, 207, .12);
 }
 
@@ -1125,7 +1128,7 @@ body {
 
 .home-section {
   position: relative;
-  padding: 4.65rem 0;
+  padding: clamp(2.35rem, 5vw, 3.35rem) 0;
   overflow: hidden;
 }
 
@@ -1229,7 +1232,7 @@ body {
 }
 
 .section-heading {
-  margin-bottom: 1.35rem !important;
+  margin-bottom: 1rem !important;
 }
 
 .section-heading h1,
@@ -1358,9 +1361,13 @@ body {
     linear-gradient(165deg, rgba(255, 255, 255, .94), rgba(240, 249, 246, .92) 45%, rgba(241, 247, 255, .9));
 }
 
+.row.experience .card {
+  margin-bottom: .7rem;
+}
+
 #experience .card-body,
 #education .card-body {
-  padding: 1.25rem 1.3rem;
+  padding: 1.05rem 1.3rem;
 }
 
 #experience .card .exp-title,
@@ -1419,7 +1426,7 @@ body {
 }
 
 .editorial-row {
-  padding: 1.08rem 0 1.18rem;
+  padding: .78rem 0 .84rem;
 }
 
 .editorial-copy p,
@@ -1431,16 +1438,18 @@ body {
 #experience .card-text,
 #education .card-text {
   font-size: 1.06rem;
-  line-height: 1.86;
+  line-height: 1.58;
   letter-spacing: .002em;
   color: #355370 !important;
   font-family: "Roboto", "Source Sans 3", "Segoe UI", sans-serif;
+  padding: .45rem 1rem .25rem;
 }
 
 #experience .card .exp-meta,
 #education .card .exp-meta {
   font-size: .98rem;
   color: #68809a !important;
+  line-height: 1.42;
 }
 
 .dark #experience .card-text,
@@ -1615,7 +1624,7 @@ body.dark {
   margin: .35rem 0 0;
   color: #5f7894;
   font-size: 1rem;
-  line-height: 1.72;
+  line-height: 1.5;
 }
 
 .publication-portal-label {
@@ -1698,7 +1707,7 @@ body.dark {
   margin-bottom: 0;
   color: #4e6783;
   font-size: 1.03rem;
-  line-height: 1.8;
+  line-height: 1.53;
 }
 
 .publications-actions {
@@ -1762,10 +1771,10 @@ body.dark {
 }
 
 .publication-page-note {
-  margin-bottom: 1rem;
+  margin-bottom: .78rem;
   color: #637c97;
   font-size: .98rem;
-  line-height: 1.72;
+  line-height: 1.5;
 }
 
 .publication-records {
@@ -1775,8 +1784,8 @@ body.dark {
 }
 
 .publication-records li + li {
-  margin-top: .95rem;
-  padding-top: .95rem;
+  margin-top: .72rem;
+  padding-top: .72rem;
   border-top: 1px solid rgba(86, 147, 214, .12);
 }
 
@@ -1792,7 +1801,7 @@ body.dark {
 .publication-record-meta {
   color: #607a96;
   font-size: .98rem;
-  line-height: 1.72;
+  line-height: 1.5;
 }
 
 .publication-record-badge {
@@ -1996,7 +2005,7 @@ body.dark {
   font-size: clamp(.82rem, .94vw, .92rem);
   font-weight: 600;
   letter-spacing: -.005em;
-  line-height: 1.55;
+  line-height: 1.38;
 }
 
 .quote-source {
@@ -2059,10 +2068,10 @@ body.dark {
 }
 
 #about .overview-copy p {
-  margin-bottom: .78rem;
+  margin-bottom: .62rem;
   color: #395774;
   font-size: 1rem;
-  line-height: 1.82;
+  line-height: 1.60;
   text-align: justify;
 }
 
@@ -2071,8 +2080,8 @@ body.dark {
 }
 
 .overview-keyline {
-  margin-top: 1.15rem;
-  padding: .85rem 1rem;
+  margin-top: .95rem;
+  padding: .70rem 1rem;
   border: 1px solid rgba(86, 147, 214, .1);
   border-radius: 20px;
   background:
@@ -2225,8 +2234,8 @@ body.dark {
 }
 
 #about .portrait-title {
-  margin-top: 1.08rem;
-  padding-bottom: 1.02rem;
+  margin-top: .8rem;
+  padding-bottom: .74rem;
   border-bottom: 1px solid rgba(104, 152, 202, .14);
 }
 
@@ -2237,15 +2246,15 @@ body.dark {
 #about .portrait-title h3,
 #about .portrait-title h3 a,
 #about .portrait-title h3 span {
-  line-height: 1.56;
+  line-height: 1.39;
 }
 
 #profile .network-icon {
   margin-top: auto;
-  padding-top: 1rem;
+  padding-top: .75rem;
   display: flex;
   flex-wrap: wrap;
-  gap: .72rem;
+  gap: .56rem;
   justify-content: center;
   border-top: 1px solid rgba(104, 152, 202, .14);
 }
@@ -2303,7 +2312,7 @@ body.dark {
 }
 
 .overview-quote-source {
-  margin: .82rem 0 0;
+  margin: .55rem 0 0;
   color: #5c7795;
   font-family: "Cinzel", "Source Serif 4", Georgia, serif;
   font-size: .8rem;
@@ -2318,7 +2327,7 @@ body.dark {
 
 .overview-copy {
   max-width: none;
-  margin-top: 1.05rem;
+  margin-top: .82rem;
 }
 
 .dark #about .portrait-title {
@@ -2433,14 +2442,14 @@ body.dark {
 
 .teaching-course-list {
   display: grid;
-  gap: .85rem;
+  gap: .65rem;
 }
 
 .teaching-course-item {
   display: grid;
-  gap: .7rem;
+  gap: .48rem;
   align-items: start;
-  padding: .95rem 1rem;
+  padding: .76rem 1rem;
   border-radius: 20px;
   border: 1px solid rgba(86, 147, 214, .1);
   background: rgba(255, 255, 255, .72);
@@ -2527,18 +2536,18 @@ body.dark {
 .supervision-note {
   margin-bottom: 0;
   color: #4a6988;
-  line-height: 1.72;
+  line-height: 1.5;
 }
 
 .supervision-metrics {
   display: grid;
   grid-template-columns: 1fr;
-  gap: .75rem;
+  gap: .55rem;
   margin-bottom: .85rem;
 }
 
 .supervision-metric {
-  padding: .9rem .75rem;
+  padding: .7rem .75rem;
   border-radius: 20px;
   background:
     linear-gradient(160deg, rgba(232, 244, 255, .82), rgba(255, 255, 255, .94));
