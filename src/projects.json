@@ -13,17 +13,19 @@
       "includes": [
         "Argyris finite elements and Fourier–Ritz solvers",
         "Local mesh refinement and shear-deformable plate and beam models",
-        "Fourier–HCT checks and a nine-restraint reference calculation"
+        "Fourier–HCT checks and a nine-restraint reference calculation",
+        "Endpoint refinement in relative coordinates and Fourier conditioning checks"
       ],
       "data": "Python source only. The reference calculation builds its model in code. No datasets, saved results or plotting scripts are included.",
       "commands": [
         "python -m pip install -r scripts/requirements.txt",
         "python -B scripts/main.py --stage spectral-check",
-        "python -B scripts/main.py --stage reference"
+        "python -B scripts/main.py --stage reference",
+        "python -B scripts/rankstudy.py"
       ],
       "language": "Python",
-      "bytes": 97283,
-      "sha256": "2170d60633e7be2927216137225215b90ddcf986d113f125fd1aa5b38906e90a",
+      "bytes": 108769,
+      "sha256": "a31fa406ff2716fbea217551cb275a029037f19d88de0b45d4ae721f1ce0c6a3",
       "updated": "2026-12-27",
       "authors": "C. C. Zhang, S. Zhang, and J. Jiang",
       "venue": "Journal of Vibration and Control",
