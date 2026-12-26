@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-27",
   "projects": [
+    {
+      "id": "stiffener-rotation",
+      "title": "Modal adaptation reduces frequency gains from stiffener rotation at fixed mass in a perforated plate",
+      "short": "Stiffener rotation",
+      "journal": "JVC",
+      "status": "In revision",
+      "area": "Structural dynamics",
+      "file": "stiffener-rotation-code.zip",
+      "description": "Compute how rotating a stiffener changes the fundamental frequency of a perforated plate. Compare the original-mode estimate with a new eigenvalue solution at fixed reinforcement mass.",
+      "includes": [
+        "Argyris finite elements and Fourier–Ritz solvers",
+        "Local mesh refinement and shear-deformable plate and beam models",
+        "Fourier–HCT checks and a nine-restraint reference calculation"
+      ],
+      "data": "Python source only. The reference calculation builds its model in code. No datasets, saved results or plotting scripts are included.",
+      "commands": [
+        "python -m pip install -r scripts/requirements.txt",
+        "python -B scripts/main.py --stage spectral-check",
+        "python -B scripts/main.py --stage reference"
+      ],
+      "language": "Python",
+      "bytes": 97283,
+      "sha256": "2170d60633e7be2927216137225215b90ddcf986d113f125fd1aa5b38906e90a",
+      "updated": "2026-12-27",
+      "authors": "C. C. Zhang, S. Zhang, and J. Jiang",
+      "venue": "Journal of Vibration and Control",
+      "referenceDetails": "manuscript in revision"
+    },
     {
       "id": "event-history-reduction",
       "title": "Event history reduction for sharp comparison of reliability forecasts from incomplete inspections",
