@@ -1121,13 +1121,7 @@
       // A quick tap can select a section before the mobile menu has finished opening.
       const menu = document.getElementById('navbar-content');
       menu.addEventListener('click', event => {
-        const link = event.target.closest('a[href^="#"]');
-        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        // Keep the selected section shareable when the theme animates the scroll.
-        if (link.hash === '#publication' || window.location.hash === '#publication') {
-          window.history.replaceState(window.history.state, '', link.hash);
-        }
-        if (menu.classList.contains('collapsing')) {
+        if (event.target.closest('a[href^="#"]') && menu.classList.contains('collapsing')) {
           window.jQuery(menu).one('shown.bs.collapse', () => window.jQuery(menu).collapse('hide'));
         }
       });
