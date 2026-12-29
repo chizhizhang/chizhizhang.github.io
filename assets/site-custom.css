@@ -2002,7 +2002,7 @@ body.dark {
 #about .portrait-title .profile-role {
   color: #365775;
   font-family: "Source Sans 3", sans-serif;
-  font-size: clamp(.82rem, .94vw, .92rem);
+  font-size: .92rem;
   font-weight: 600;
   letter-spacing: -.005em;
   line-height: 1.38;
@@ -2071,8 +2071,24 @@ body.dark {
   margin-bottom: .62rem;
   color: #395774;
   font-size: 1rem;
-  line-height: 1.60;
-  text-align: justify;
+  line-height: 1.55;
+  text-align: start;
+}
+
+#about .overview-copy p.overview-lede {
+  font-family: "Source Sans 3", sans-serif;
+  color: #17385b;
+  font-size: 1.07rem;
+  font-weight: 600;
+  line-height: 1.48;
+}
+
+#about .overview-copy p.overview-career {
+  margin-top: .9rem;
+  padding-top: .75rem;
+  border-top: 1px solid rgba(104, 152, 202, .18);
+  font-size: .92rem;
+  line-height: 1.5;
 }
 
 #about .overview-copy p:last-child {
@@ -2158,6 +2174,10 @@ body.dark {
   color: #a8d2ff;
 }
 
+.dark #about .overview-copy p.overview-lede {
+  color: #edf5ff;
+}
+
 .dark #about .overview-copy p {
   color: rgba(226, 237, 255, .82);
 }
@@ -2219,7 +2239,8 @@ body.dark {
 }
 
 #profile {
-  height: 100%;
+  height: auto;
+  align-self: flex-start;
   display: flex;
   flex-direction: column;
   padding: 1.6rem 1.25rem 1.25rem;
@@ -2234,29 +2255,72 @@ body.dark {
 }
 
 #about .portrait-title {
-  margin-top: .8rem;
-  padding-bottom: .74rem;
-  border-bottom: 1px solid rgba(104, 152, 202, .14);
+  container-type: inline-size;
+  margin-top: 1.1rem;
+  padding-bottom: 1rem;
 }
 
 #about .portrait-title h2 {
-  font-size: 1.46rem;
+  margin: 0 0 .3rem;
+  font-size: 1.25rem;
+  font-size: min(1.36rem, 9.4cqi);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.03em;
 }
 
-#about .portrait-title h3,
-#about .portrait-title h3 a,
+#about .profile-name-cn {
+  margin-bottom: .8rem;
+  font-size: .93rem;
+  line-height: 1.4;
+}
+
+#about .portrait-title .profile-role {
+  margin: 0 0 .22rem;
+  text-wrap: balance;
+}
+
+#about .portrait-title h3:not(.profile-role) {
+  margin: .55rem 0 0;
+  font-size: .82rem;
+  font-weight: 400;
+  line-height: 1.42;
+  text-wrap: balance;
+}
+
+#about .portrait-title .profile-role + h3:not(.profile-role) {
+  margin-top: 1rem;
+}
+
 #about .portrait-title h3 span {
-  line-height: 1.39;
+  line-height: inherit;
+}
+
+#about .portrait-title h3.profile-email {
+  margin-top: .85rem;
+  font-size: min(.84rem, 6.25cqi);
+  font-weight: 500;
+  overflow-wrap: anywhere;
 }
 
 #profile .network-icon {
-  margin-top: auto;
+  margin-top: 0;
   padding-top: .75rem;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 2.3rem));
   gap: .56rem;
   justify-content: center;
   border-top: 1px solid rgba(104, 152, 202, .14);
+}
+
+#profile .network-icon a {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+#profile .network-icon .big-icon {
+  font-size: 1.45rem;
 }
 
 #profile .network-icon li {
@@ -2328,10 +2392,6 @@ body.dark {
 .overview-copy {
   max-width: none;
   margin-top: .82rem;
-}
-
-.dark #about .portrait-title {
-  border-bottom-color: rgba(126, 177, 232, .14);
 }
 
 .dark #profile .network-icon {
