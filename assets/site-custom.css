@@ -105,7 +105,7 @@ body {
 
 #experience .container,
 #education .container,
-#publications .container,
+#publication .container,
 #teaching .container,
 #service .container,
 #contact .container {
@@ -440,7 +440,7 @@ img.institution-logo[src$="chongqing-university.png"] {
 }
 
 #research-focus .container,
-#publications .container,
+#publication .container,
 #teaching .container,
 #service .container,
 #contact .container {
@@ -448,7 +448,7 @@ img.institution-logo[src$="chongqing-university.png"] {
 }
 
 #research-focus,
-#publications,
+#publication,
 #teaching,
 #service,
 #contact {
@@ -456,7 +456,7 @@ img.institution-logo[src$="chongqing-university.png"] {
 }
 
 #research-focus .home-section-bg,
-#publications .home-section-bg,
+#publication .home-section-bg,
 #teaching .home-section-bg,
 #service .home-section-bg,
 #contact .home-section-bg {
@@ -890,7 +890,7 @@ body {
 }
 
 #research-focus .home-section-bg,
-#publications .home-section-bg,
+#publication .home-section-bg,
 #teaching .home-section-bg,
 #service .home-section-bg,
 #contact .home-section-bg {
@@ -1051,7 +1051,7 @@ body.dark {
 }
 
 .dark #research-focus .home-section-bg,
-.dark #publications .home-section-bg,
+.dark #publication .home-section-bg,
 .dark #teaching .home-section-bg,
 .dark #service .home-section-bg,
 .dark #contact .home-section-bg {
@@ -1260,7 +1260,7 @@ body {
 #research-focus .container,
 #experience .container,
 #education .container,
-#publications .container,
+#publication .container,
 #teaching .container,
 #contact .container {
   position: relative;
@@ -1401,17 +1401,17 @@ body {
     linear-gradient(160deg, rgba(245, 247, 251, .92), rgba(236, 240, 246, .9));
 }
 
-#publications .editorial-panel {
+#publication .editorial-panel {
   background:
     linear-gradient(160deg, rgba(255, 255, 255, .92), rgba(255, 244, 235, .6) 34%, rgba(237, 244, 255, .85) 88%);
 }
 
-#publications .publication-editorial-title:first-child,
-#publications .publication-editorial-group:first-child .publication-editorial-title {
+#publication .publication-editorial-title:first-child,
+#publication .publication-editorial-group:first-child .publication-editorial-title {
   color: #32557a;
 }
 
-#publications .publication-editorial-group:last-child .publication-editorial-title {
+#publication .publication-editorial-group:last-child .publication-editorial-title {
   color: #7b6ca8;
 }
 
@@ -1563,7 +1563,7 @@ body.dark {
 .dark #research-focus .editorial-stack,
 .dark #experience .card,
 .dark #education .card:not(.card-nondegree):not(.card-prior-study),
-.dark #publications .editorial-panel,
+.dark #publication .editorial-panel,
 .dark #teaching .editorial-stack,
 .dark #contact .editorial-stack {
   background: linear-gradient(160deg, rgba(15, 29, 45, .95), rgba(10, 21, 34, .98));

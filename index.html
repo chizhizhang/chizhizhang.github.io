@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="./assets/leaflet.css" integrity="" media="all"
     onload="this.media=&quot;all&quot;">
   <link rel="stylesheet" href="./assets/site-base.css">
-  <link rel="stylesheet" href="./assets/site-custom.css?v=20261221-spacing">
+  <link rel="stylesheet" href="./assets/site-custom.css?v=publication">
   <link rel="stylesheet" href="./assets/code-light.css" title="hl-light" media="all"
     onload="this.media=&quot;all&quot;">
   <link rel="stylesheet" href="./assets/code-dark.css" title="hl-dark" media="print"
@@ -165,7 +165,7 @@
       background: transparent;
     }
 
-    #publications .selection-heading {
+    #publication .selection-heading {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -174,30 +174,30 @@
       margin-bottom: 1.15rem;
     }
 
-    #publications .selection-heading h1 {
+    #publication .selection-heading h1 {
       margin: 0;
     }
 
-    #publications .selection-note {
+    #publication .selection-note {
       margin: 0 0 .85rem;
       font-size: .9rem;
     }
 
-    #publications .editorial-panel {
+    #publication .editorial-panel {
       padding: 1.35rem 1.45rem;
     }
 
-    #publications .publication-editorial-title {
+    #publication .publication-editorial-title {
       margin: 0 0 .9rem;
       font-size: 1.17rem;
     }
 
-    #publications .publication-editorial-group + .publication-editorial-group {
+    #publication .publication-editorial-group + .publication-editorial-group {
       margin-top: 1.5rem;
       padding-top: 1.4rem;
     }
 
-    #publications .publication-records li {
+    #publication .publication-records li {
       display: grid;
       grid-template-columns: 3.2rem minmax(0, 1fr);
       gap: .8rem;
@@ -205,64 +205,64 @@
       overflow-wrap: anywhere;
     }
 
-    #publications .publication-records li + li {
+    #publication .publication-records li + li {
       margin-top: .95rem;
       padding-top: .95rem;
     }
 
-    #publications .publication-year {
+    #publication .publication-year {
       font-size: .87rem;
       font-weight: 600;
       color: #416687;
       font-variant-numeric: tabular-nums;
     }
 
-    #publications .pub-title {
+    #publication .pub-title {
       font-size: 1.06rem;
       line-height: 1.42;
       margin: 0 0 .34rem;
     }
 
-    #publications .pub-meta {
+    #publication .pub-meta {
       display: block;
       font-size: .94rem;
       line-height: 1.5;
     }
 
-    #publications .pub-meta strong {
+    #publication .pub-meta strong {
       color: #765016;
       font-size: .87rem;
     }
 
-    #publications .selection-footer {
+    #publication .selection-footer {
       text-align: right;
       margin: 1.1rem 0 0;
     }
 
-    #publications .selection-footer a {
+    #publication .selection-footer a {
       font-weight: 600;
     }
 
-    .dark #publications .publication-editorial-group .publication-editorial-title,
-    .dark #publications .publication-year {
+    .dark #publication .publication-editorial-group .publication-editorial-title,
+    .dark #publication .publication-year {
       color: #b9d6f2;
     }
 
-    .dark #publications .pub-meta strong {
+    .dark #publication .pub-meta strong {
       color: #f8d38c;
     }
 
     @media (max-width: 575.98px) {
-      #publications .editorial-panel {
+      #publication .editorial-panel {
         padding: 1rem;
       }
 
-      #publications .publication-records li {
+      #publication .publication-records li {
         grid-template-columns: minmax(0, 1fr);
         gap: .2rem;
       }
 
-      #publications .selection-footer {
+      #publication .selection-footer {
         text-align: left;
       }
     }
@@ -331,8 +331,8 @@
                   data-target="#experience"><span>Appointments</span></a></li>
               <li class="nav-item"><a class="nav-link" href="#education"
                   data-target="#education"><span>Education</span></a></li>
-              <li class="nav-item"><a class="nav-link" href="#publications"
-                  data-target="#publications"><span>Publications</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#publication"
+                  data-target="#publication"><span>Publication</span></a></li>
               <li class="nav-item"><a class="nav-link" href="#teaching"
                   data-target="#teaching"><span>Teaching</span></a></li>
               <li class="nav-item"><a class="nav-link" href="#contact"
@@ -881,7 +881,7 @@
         </div>
       </div>
     </section>
-    <section id="publications" class="home-section wg-collection" aria-labelledby="selected-publications">
+    <section id="publication" class="home-section wg-collection" aria-labelledby="selected-publications">
       <div class="home-section-bg"></div>
       <div class="container">
         <div class="row">
@@ -1121,7 +1121,13 @@
       // A quick tap can select a section before the mobile menu has finished opening.
       const menu = document.getElementById('navbar-content');
       menu.addEventListener('click', event => {
-        if (event.target.closest('a[href^="#"]') && menu.classList.contains('collapsing')) {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        // Keep the selected section shareable when the theme animates the scroll.
+        if (link.hash === '#publication' || window.location.hash === '#publication') {
+          window.history.replaceState(window.history.state, '', link.hash);
+        }
+        if (menu.classList.contains('collapsing')) {
           window.jQuery(menu).one('shown.bs.collapse', () => window.jQuery(menu).collapse('hide'));
         }
       });
