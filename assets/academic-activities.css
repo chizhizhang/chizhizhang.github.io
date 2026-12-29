@@ -1,3 +1,15 @@
+.catalog-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .55rem 1.2rem;
+}
+.catalog-heading .publications-title { margin: 0; }
+.catalog-heading a { color: #1f6fbe; font-size: .93rem; font-weight: 600; }
+.dark .catalog-heading a { color: #a8d2ff; }
+.academic-activities-page .activity-search-wrap { margin-top: .9rem; }
+#activity-content, .activity-record { scroll-margin-top: 90px; }
 .activity-layout {
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
