@@ -2779,9 +2779,25 @@ body.dark {
   color: rgba(223, 236, 255, .76);
 }
 
+@media (min-width: 992px) {
+  .overview-copy {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+}
+
+.overview-admissions p { text-wrap: balance; }
+
 @media (min-width: 992px) and (max-width: 1199.98px) {
-  .overview-stage-header { grid-template-columns: 1fr; }
-  .overview-quote { max-width: none; }
+  .overview-stage-header {
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+  }
+  .overview-quote { padding: .7rem .85rem; }
+  .overview-quote-text { font-size: 1.06rem; }
+  .overview-quote-source { margin-top: .25rem; }
 }
 #contact-map .leaflet-popup-content { color: #173759; line-height: 1.65; }
 .ciomp-map-marker span {
